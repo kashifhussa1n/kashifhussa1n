@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/kashifhussa1n/kashifhussa1n/2db6f6fcbd528cee5d73b57cf05af280b8dfb4af/assets/profile-overview.svg" width="860" alt="Public GitHub contribution graph, followed by contribution statistics and development and motion design skills." />
+<img src="https://raw.githubusercontent.com/kashifhussa1n/kashifhussa1n/14d091acd783ba2c7d1b8b289fa3a47b8c50b563/assets/profile-overview.svg" width="860" alt="Public GitHub contribution graph, followed by contribution statistics and development and motion design skills." />
 
 [Portfolio](https://kashifhussa1n.framer.website/) · [LinkedIn](https://www.linkedin.com/in/kashifhussa1n/) · [GitHub](https://github.com/kashifhussa1n?tab=repositories) · [Gmail](mailto:kashif.ksamedia@gmail.com)
 
